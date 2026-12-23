@@ -1,6 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
+import { ContactPrompt } from '@/components/ContactPrompt';
 
 export default function PrivacyPolicy() {
   const t = useTranslations('Privacy');
@@ -48,7 +49,10 @@ export default function PrivacyPolicy() {
               <p><span className="font-semibold text-white">fatilum OÜ</span></p>
               <p>{t('sections.contact.registry')}: 14249878</p>
               <p>{t('sections.contact.vat')}: EE102888722</p>
-              <p>{t('sections.contact.address')}: Ahtri tn 12, Tallinn, Estonia</p>
+              <p>{t('sections.contact.address')}: Ahtri tn 12, 15551 Tallinn, Estonia</p>
+            </div>
+            <div className="mt-4">
+              <ContactPrompt text={t('sections.contact.text')} />
             </div>
           </section>
         </div>

@@ -69,7 +69,7 @@
             },
             "cookies": {
                 "title": "Küpsised",
-                "content": "Me ei kasuta küpsiseid ega jälitamistehnoloogiaid meie veebisaidil. Teie brauserimise kogemust ei jälgita."
+                "content": "Kasutame ühte funktsionaalset küpsist NEXT_LOCALE, mis jätab meelde teie valitud keele ja kustutatakse brauseri sulgemisel. Me ei kasuta reklaami- ega jälgimisküpsiseid. Külastusi mõõdame teenusega Vercel Web Analytics, mis töötab küpsisteta ja annab meile ainult anonüümset koondstatistikat."
             },
             "userRights": {
                 "title": "Teie õigused",
@@ -82,6 +82,7 @@
                 ]
             },
             "contact": {
+                "text": "Oma andmeid puudutavate küsimuste korral kasutage palun kontaktivormi.",
                 "title": "Kontaktandmed",
                 "registry": "Registri kood",
                 "vat": "KM",
@@ -89,7 +90,7 @@
                 "email": "E-post"
             }
         },
-        "lastUpdated": "Viimati värskendatud: august 2026"
+        "lastUpdated": "Viimati värskendatud: detsember 2026"
     },
     "Legal": {
         "title": "Juriidiline teatis",
@@ -119,9 +120,9 @@
             },
             "contact": {
                 "title": "Võtke meiega ühendust",
-                "text": "Kui teil on juriidilisi küsimusi, võtke meiega ühendust aadressil:"
+                "text": "Õiguslike küsimuste korral kasutage palun kontaktivormi."
             }
         },
-        "lastUpdated": "Viimati värskendatud: august 2026"
+        "lastUpdated": "Viimati värskendatud: detsember 2026"
     }
 }
