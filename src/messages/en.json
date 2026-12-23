@@ -69,7 +69,7 @@
             },
             "cookies": {
                 "title": "Cookies",
-                "content": "We do not use cookies or tracking technologies on our website. Your browsing experience is not tracked."
+                "content": "We use one functional cookie, NEXT_LOCALE, which remembers the language you choose and is deleted when you close your browser. We do not use advertising or tracking cookies. We measure visits with Vercel Web Analytics, which works without cookies and gives us only anonymous, aggregated statistics."
             },
             "userRights": {
                 "title": "Your Rights",
@@ -82,6 +82,7 @@
                 ]
             },
             "contact": {
+                "text": "For any question about your data, please use the contact form.",
                 "title": "Contact Information",
                 "registry": "Registry Code",
                 "vat": "VAT",
@@ -89,7 +90,7 @@
                 "email": "Email"
             }
         },
-        "lastUpdated": "Last updated: August 2026"
+        "lastUpdated": "Last updated: December 2026"
     },
     "Legal": {
         "title": "Legal Notice",
@@ -119,9 +120,9 @@
             },
             "contact": {
                 "title": "Contact Us",
-                "text": "For any legal inquiries, please contact us at:"
+                "text": "For any legal inquiry, please use the contact form."
             }
         },
-        "lastUpdated": "Last updated: August 2026"
+        "lastUpdated": "Last updated: December 2026"
     }
 }

@@ -69,7 +69,7 @@
             },
             "cookies": {
                 "title": "Cookies",
-                "content": "Wir verwenden keine Cookies oder Tracking-Technologien auf unserer Website. Ihre Browser-Aktivität wird nicht verfolgt."
+                "content": "Wir verwenden ein einziges funktionales Cookie, NEXT_LOCALE, das die von Ihnen gewählte Sprache speichert und beim Schließen des Browsers gelöscht wird. Wir verwenden keine Werbe- oder Tracking-Cookies. Besuche messen wir mit Vercel Web Analytics, das ohne Cookies funktioniert und uns nur anonyme, zusammengefasste Statistiken liefert."
             },
             "userRights": {
                 "title": "Ihre Rechte",
@@ -82,6 +82,7 @@
                 ]
             },
             "contact": {
+                "text": "Für Fragen zu Ihren Daten nutzen Sie bitte das Kontaktformular.",
                 "title": "Kontaktinformationen",
                 "registry": "Registrierungscode",
                 "vat": "Umsatzsteuer-ID",
@@ -89,7 +90,7 @@
                 "email": "E-Mail"
             }
         },
-        "lastUpdated": "Zuletzt aktualisiert: August 2026"
+        "lastUpdated": "Zuletzt aktualisiert: Dezember 2026"
     },
     "Legal": {
         "title": "Rechtliche Hinweise",
@@ -119,9 +120,9 @@
             },
             "contact": {
                 "title": "Kontaktieren Sie uns",
-                "text": "Bei Fragen zur Rechtmäßigkeit kontaktieren Sie uns unter:"
+                "text": "Für rechtliche Anfragen nutzen Sie bitte das Kontaktformular."
             }
         },
-        "lastUpdated": "Zuletzt aktualisiert: August 2026"
+        "lastUpdated": "Zuletzt aktualisiert: Dezember 2026"
     }
 }

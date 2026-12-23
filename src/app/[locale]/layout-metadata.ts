@@ -41,7 +41,7 @@ export async function getEnhancedMetadata(
   const languages: Record<string, string> = {
     en: info.url,
     es: info.url + '/es',
-    ee: info.url + '/ee',
+    et: info.url + '/ee', // ISO code for Estonian; the URL stays /ee
     pt: info.url + '/pt',
     it: info.url + '/it',
     fr: info.url + '/fr',

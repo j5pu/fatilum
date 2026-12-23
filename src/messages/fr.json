@@ -69,7 +69,7 @@
             },
             "cookies": {
                 "title": "Cookies",
-                "content": "Nous n'utilisons pas de cookies ou de technologies de suivi sur notre site Web. Votre expérience de navigation n'est pas suivie."
+                "content": "Nous utilisons un seul cookie fonctionnel, NEXT_LOCALE, qui mémorise la langue que vous choisissez et est supprimé à la fermeture du navigateur. Nous n'utilisons pas de cookies publicitaires ou de suivi. Nous mesurons les visites avec Vercel Web Analytics, qui fonctionne sans cookies et ne nous fournit que des statistiques anonymes et agrégées."
             },
             "userRights": {
                 "title": "Vos Droits",
@@ -82,6 +82,7 @@
                 ]
             },
             "contact": {
+                "text": "Pour toute question sur vos données, veuillez utiliser le formulaire de contact.",
                 "title": "Informations de Contact",
                 "registry": "Code d'Enregistrement",
                 "vat": "TVA",
@@ -89,7 +90,7 @@
                 "email": "Email"
             }
         },
-        "lastUpdated": "Dernière mise à jour: août 2026"
+        "lastUpdated": "Dernière mise à jour: décembre 2026"
     },
     "Legal": {
         "title": "Avis Juridique",
@@ -119,9 +120,9 @@
             },
             "contact": {
                 "title": "Nous Contacter",
-                "text": "Pour toute question juridique, veuillez nous contacter à:"
+                "text": "Pour toute question juridique, veuillez utiliser le formulaire de contact."
             }
         },
-        "lastUpdated": "Dernière mise à jour: août 2026"
+        "lastUpdated": "Dernière mise à jour: décembre 2026"
     }
 }

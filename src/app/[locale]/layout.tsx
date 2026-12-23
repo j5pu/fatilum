@@ -47,7 +47,7 @@ export default async function RootLayout({params, children}: LayoutProps) {
   const messages = messagesByLocale[locale as Locale] || messagesByLocale.en;
 
   return (
-    <html lang={locale} dir={dir} suppressHydrationWarning>
+    <html lang={locale === 'ee' ? 'et' : locale} dir={dir} suppressHydrationWarning>
       <head />
       <body>
         <LayoutClient

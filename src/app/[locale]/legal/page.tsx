@@ -1,6 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
+import { ContactPrompt } from '@/components/ContactPrompt';
 
 export default function LegalNotice() {
   const t = useTranslations('Legal');
@@ -17,7 +18,7 @@ export default function LegalNotice() {
               <p><span className="font-semibold text-white">fatilum OÜ</span></p>
               <p>{t('sections.company.registry')}: 14249878</p>
               <p>{t('sections.company.vat')}: EE102888722</p>
-              <p>{t('sections.company.address')}: Ahtri tn 12, Tallinn, Estonia</p>
+              <p>{t('sections.company.address')}: Ahtri tn 12, 15551 Tallinn, Estonia</p>
             </div>
           </section>
 
@@ -43,7 +44,7 @@ export default function LegalNotice() {
 
           <section>
             <h2 className="text-2xl font-semibold mb-4 text-white">{t('sections.contact.title')}</h2>
-            <p className="text-gray-300">{t('sections.contact.text')}</p>
+            <ContactPrompt text={t('sections.contact.text')} />
           </section>
         </div>
 

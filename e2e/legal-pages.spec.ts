@@ -79,7 +79,7 @@ test.describe('Legal Pages - Privacy and Legal Notice', () => {
     expect(text).toContain('fatilum OÜ');
     expect(text).toContain('14249878');
     expect(text).toContain('EE102888722');
-    expect(text).toContain('Ahtri tn 12');
+    expect(text).toContain('Ahtri tn 12, 15551 Tallinn');
   });
 
   test('Legal Notice includes all required sections', async ({ page }) => {
@@ -146,4 +146,13 @@ test.describe('Legal Pages - Privacy and Legal Notice', () => {
     const content = await page.textContent('body');
     expect(content).toContain('Last updated');
   });
+
+  for (const path of ['privacy', 'legal']) {
+    test(`Contact button opens the form in ${path}`, async ({ page }) => {
+      await page.goto(`/en/${path}`, { waitUntil: 'networkidle' });
+      await expect(page.locator('main, body').first()).toContainText('please use the contact form');
+      await page.getByRole('button', { name: 'Contact' }).click();
+      await expect(page.locator('form')).toBeVisible();
+    });
+  }
 });
