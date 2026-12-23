@@ -17,7 +17,7 @@
     "e2e:debug": "playwright test --debug"
   },
   "dependencies": {
-    "@formatjs/intl": "^4.2.1",
+    "@formatjs/intl": "^6.2.1",
     "@vercel/analytics": "^2.0.1",
     "framer-motion": "^15.0.3",
     "next": "^16.5.3",
