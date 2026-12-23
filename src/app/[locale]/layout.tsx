@@ -1,5 +1,8 @@
 import './globals.css'
 import { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { hasLocale } from "next-intl";
+import { locales } from "@/i18n/config";
 import React from "react";
 import { getDirection, getIntl } from "@/lib/intl";
 import { getHost } from "@/lib/host";
@@ -34,6 +37,7 @@ export async function generateMetadata(
   props: any,
 ): Promise<Metadata> {
   const { locale } = await props.params;
+  if (!hasLocale(locales, locale)) notFound();
   const intl = await getIntl(locale);
   const info = await getHost()
 
@@ -43,6 +47,8 @@ export async function generateMetadata(
 
 export default async function RootLayout({params, children}: LayoutProps) {
   const { locale } = await params;
+  // Any other first segment is a 404 instead of a copy of the home page.
+  if (!hasLocale(locales, locale)) notFound();
   const dir = getDirection(locale);
   const messages = messagesByLocale[locale as Locale] || messagesByLocale.en;
 
