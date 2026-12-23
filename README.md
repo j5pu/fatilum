@@ -3,10 +3,10 @@
 > A modern, high-performance web application for M&A opportunity research and company scouting, built with Next.js 16, React 19, TypeScript, and Tailwind CSS.
 
 [![Node.js](https://img.shields.io/badge/Node.js->=24.0.0-green?logo=node.js)](https://nodejs.org/)
-[![Next.js](https://img.shields.io/badge/Next.js-16.3.1-black?logo=next.js)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19.2.8-blue?logo=react)](https://react.dev/)
+[![Next.js](https://img.shields.io/badge/Next.js-16.5.3-black?logo=next.js)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19.3.1-blue?logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0.3-blue?logo=typescript)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.3.3-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.3.5-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
 [![GitHub Actions](https://img.shields.io/github/actions/workflow/status/j5pu/fatilum/tests.yml?branch=main&logo=github&label=Tests)](https://github.com/j5pu/fatilum/actions/workflows/tests.yml)
 [![License](https://img.shields.io/badge/License-MIT-green)]()
 
@@ -25,18 +25,18 @@
 ## 📋 Tech Stack
 
 ### Frontend
-- **Next.js 16.3.1** - React framework with App Router
-- **React 19.2.8** - UI library
+- **Next.js 16.5.3** - React framework with App Router
+- **React 19.3.1** - UI library
 - **TypeScript 6.0.3** - Type-safe development
-- **Tailwind CSS 4.3.3** - Utility-first CSS framework (CSS-first config)
-- **Framer Motion 13.1.0** - Animation library
-- **next-intl 4.13.7** - Internationalization
+- **Tailwind CSS 4.3.5** - Utility-first CSS framework (CSS-first config)
+- **Framer Motion 15.0.3** - Animation library
+- **next-intl 4.17.3** - Internationalization
 
 ### Development & Testing
-- **Jest 30.4.2** - Unit testing framework
-- **Playwright 1.62.1** - E2E browser testing
-- **axe-core 4.13.0** - Accessibility testing
-- **ESLint 9.39.5** - Code quality (flat config, `eslint.config.mjs`)
+- **Jest 30.5.2** - Unit testing framework
+- **Playwright 1.66.1** - E2E browser testing
+- **axe-core 4.14.1** - Accessibility testing
+- **ESLint 10.17.0** - Code quality (flat config, `eslint.config.mjs`)
 - **TypeScript** - Type checking
 
 ### Deployment
@@ -87,7 +87,7 @@ fatilum/
 ├── e2e/                         # Playwright E2E tests
 ├── .github/workflows/           # GitHub Actions CI/CD
 ├── jest.config.js              # Jest configuration
-├── eslint.config.mjs           # ESLint 9 flat config
+├── eslint.config.mjs           # ESLint 10 flat config
 ├── playwright.config.ts        # Playwright configuration
 └── next.config.mjs             # Next.js configuration
 ```
@@ -140,7 +140,7 @@ npm run lint            # Run ESLint & TypeScript checks
 ## 🧪 Testing
 
 ### Unit Tests (Jest)
-- 62 component tests across 10 suites with React Testing Library
+- 71 unit tests across 12 suites with React Testing Library
 - Coverage for Header, Footer, Companies, Counter, ContactForm, and more
 - Mock setup for Framer Motion, Next.js Image, next-intl
 
@@ -158,7 +158,7 @@ npm run lint            # Run ESLint & TypeScript checks
 
 ### Test Results
 ```
-✅ 62/62 unit tests passing
+✅ 71/71 unit tests passing
 ✅ 102/102 E2E tests passing
 ✅ All accessibility checks passing
 ✅ Build validation passing
@@ -217,7 +217,7 @@ All passing → Auto-deploy to Vercel
 - Command: `npm run lint`
 
 *Tests (tests.yml)*
-- **Unit Tests:** Jest suite (62 tests, ~1s)
+- **Unit Tests:** Jest suite (71 tests, ~1s)
 - **Build Check:** Next.js production build
 - **E2E Tests:** Playwright browser tests (102 tests, ~2-3 minutes)
 - Command: `npm test`, `npm run build`, `npm run e2e`
@@ -317,5 +317,5 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-**Last Updated:** August 17, 2026 | **Node.js:** 24.x | **Next.js:** 16.3.1 | **React:** 19.2.8 | **TypeScript:** 6.0.3 | **Tailwind:** 4.3.3
+**Last Updated:** December 23, 2026 | **Node.js:** 24.x | **Next.js:** 16.5.3 | **React:** 19.3.1 | **TypeScript:** 6.0.3 | **Tailwind:** 4.3.5
 
