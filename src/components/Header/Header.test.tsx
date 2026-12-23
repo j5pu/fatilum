@@ -38,7 +38,6 @@ jest.mock('next/image', () => ({
 describe('Header Component', () => {
   const mockInfo = {
     domain: 'mnopi.com',
-    headers: new Map([['host', 'localhost:3000']]) as any,
     host: 'localhost:3000',
     name: 'mnopi',
     url: 'https://localhost:3000',
