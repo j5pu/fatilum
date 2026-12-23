@@ -81,4 +81,20 @@ describe('ContactForm', () => {
 
     expect(submitButton.disabled).toBe(true);
   });
+
+  it.each([
+    ['the server rejects it', () => Promise.resolve({ ok: false, status: 429 })],
+    ['the network fails', () => Promise.reject(new Error('offline'))],
+  ])('shows an error and keeps the text when %s', async (_, response) => {
+    jest.spyOn(console, 'error').mockImplementation(() => {});
+    (global.fetch as jest.Mock).mockImplementation(response);
+    render(<ContactForm isOpen={true} onCloseAction={jest.fn()} />);
+
+    const inputs = screen.getAllByRole('textbox') as HTMLInputElement[];
+    fireEvent.change(inputs[2], { target: { value: 'Hello' } });
+    fireEvent.submit(inputs[2].closest('form')!);
+
+    expect(await screen.findByRole('alert')).toHaveTextContent('error');
+    expect(inputs[2].value).toBe('Hello');
+  });
 });

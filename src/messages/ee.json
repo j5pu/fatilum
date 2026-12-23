@@ -43,6 +43,7 @@
             "send": "Saada",
             "sending": "Saatmine...",
             "cancel": "Tühista",
+            "error": "Teie sõnumit ei saadetud. Palun proovige mõne minuti pärast uuesti.",
             "success": "Sõnum saadetud edukalt!"
         },
         "Footer": {
