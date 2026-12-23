@@ -1,5 +1,23 @@
 import { NextRequest, NextResponse } from 'next/server';
 
+const MAX_LENGTH = { name: 200, email: 254, message: 10000 };
+
+const HTML_ENTITIES: Record<string, string> = {
+  '&': '&amp;',
+  '<': '&lt;',
+  '>': '&gt;',
+  '"': '&quot;',
+  "'": '&#39;',
+};
+
+function escapeHtml(value: string) {
+  return value.replace(/[&<>"']/g, (char) => HTML_ENTITIES[char]);
+}
+
+function isText(value: unknown, max: number): value is string {
+  return typeof value === 'string' && value.trim() !== '' && value.length <= max;
+}
+
 export async function POST(request: NextRequest) {
   try {
     const { name, email, message, website } = await request.json();
@@ -16,6 +34,18 @@ export async function POST(request: NextRequest) {
     if (!name || !email || !message) {
       return NextResponse.json(
         { error: 'Missing required fields' },
+        { status: 400 }
+      );
+    }
+
+    if (
+      !isText(name, MAX_LENGTH.name) ||
+      !isText(email, MAX_LENGTH.email) ||
+      !isText(message, MAX_LENGTH.message) ||
+      !/^[^\s@<>,;]+@[^\s@<>,;]+$/.test(email)
+    ) {
+      return NextResponse.json(
+        { error: 'Invalid fields' },
         { status: 400 }
       );
     }
@@ -48,13 +78,13 @@ export async function POST(request: NextRequest) {
       from: process.env.SMTP_FROM || 'noreply@fatilum.com',
       to: process.env.CONTACT_EMAIL || 'jose@mnopi.com',
       replyTo: email,
-      subject: `New Contact Form Submission from ${name}`,
+      subject: `New Contact Form Submission from ${name.replace(/\s+/g, ' ')}`,
       html: `
         <h2>New Contact Form Submission</h2>
-        <p><strong>Name:</strong> ${name}</p>
-        <p><strong>Email:</strong> ${email}</p>
+        <p><strong>Name:</strong> ${escapeHtml(name)}</p>
+        <p><strong>Email:</strong> ${escapeHtml(email)}</p>
         <p><strong>Message:</strong></p>
-        <p>${message.replace(/\n/g, '<br>')}</p>
+        <p>${escapeHtml(message).replace(/\n/g, '<br>')}</p>
       `,
     });
 
