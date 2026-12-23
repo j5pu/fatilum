@@ -43,6 +43,7 @@
             "send": "Senden",
             "sending": "Wird gesendet...",
             "cancel": "Abbrechen",
+            "error": "Ihre Nachricht wurde nicht gesendet. Bitte versuchen Sie es in einigen Minuten erneut.",
             "success": "Nachricht erfolgreich gesendet!"
         },
         "Footer": {

@@ -43,6 +43,7 @@
             "send": "Enviar",
             "sending": "Enviando...",
             "cancel": "Cancelar",
+            "error": "Su mensaje no se ha enviado. Inténtelo de nuevo dentro de unos minutos.",
             "success": "¡Mensaje enviado con éxito!"
         },
         "Footer": {

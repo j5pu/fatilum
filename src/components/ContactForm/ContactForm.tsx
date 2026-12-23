@@ -19,6 +19,7 @@ export function ContactForm({ isOpen, onCloseAction }: { isOpen: boolean; onClos
   const [formData, setFormData] = useState({ name: '', email: '', message: '', website: '' });
   const [loading, setLoading] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [failed, setFailed] = useState(false);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -27,6 +28,7 @@ export function ContactForm({ isOpen, onCloseAction }: { isOpen: boolean; onClos
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
+    setFailed(false);
     
     try {
       const response = await fetch('/api/contact', {
@@ -42,9 +44,12 @@ export function ContactForm({ isOpen, onCloseAction }: { isOpen: boolean; onClos
           setSubmitted(false);
           onCloseAction();
         }, 2000);
+      } else {
+        setFailed(true);
       }
     } catch (error) {
       console.error('Form submission error:', error);
+      setFailed(true);
     } finally {
       setLoading(false);
     }
@@ -113,6 +118,10 @@ export function ContactForm({ isOpen, onCloseAction }: { isOpen: boolean; onClos
               />
             </div>
             
+            {failed && (
+              <p role="alert" className="text-sm text-[#ff9b9b]">{t('error')}</p>
+            )}
+
             <div className="flex gap-4">
               <button
                 type="submit"
