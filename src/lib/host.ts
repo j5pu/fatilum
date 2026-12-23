@@ -1,11 +1,11 @@
 import { headers } from 'next/headers';
-import {ReadonlyHeaders} from "next/dist/server/web/spec-extension/adapters/headers";
 
 export const domain = "mnopi.com"
 
+// Passed to client components, so everything here is serialized into the public HTML.
+// Never add request headers: on Vercel they carry credentials (OIDC token, proxy signature).
 export type HostProps = {
     domain: string;
-    headers: ReadonlyHeaders;
     host: string;
     name: string;
     url: string;
@@ -22,7 +22,6 @@ export async function getHost(): Promise<HostProps> {
 
     return {
         domain: domain,
-        headers: headersList,
         host: hostname,
         name: name,
         url: "https://" + hostname,
