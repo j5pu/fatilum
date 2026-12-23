@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { domain } from '@/lib/host';
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -7,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: '/api/',
     },
-    sitemap: 'https://fatilum.vercel.app/sitemap.xml',
+    sitemap: `https://${domain}/sitemap.xml`,
   };
 }
