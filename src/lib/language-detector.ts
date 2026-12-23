@@ -1,6 +1,9 @@
 import { locales, defaultLocale } from '@/i18n/config';
 import type { Locale } from '@/i18n/config';
 
+// Browsers send the ISO code 'et' for Estonian, while the site uses /ee.
+const LOCALE_BY_LANGUAGE: Record<string, Locale> = { et: 'ee' };
+
 // noinspection D
 /**
  * Parse Accept-Language header and extract language preferences with weights
@@ -18,7 +21,8 @@ export function parseAcceptLanguage(header: string): Record<string, number> {
 
     const parts = trimmed.split(';');
     const code = parts[0].trim();
-    const langCode = code.split('-')[0]; // Extract 'en' from 'en-US'
+    const baseCode = code.split('-')[0].toLowerCase(); // Extract 'en' from 'en-US'
+    const langCode = LOCALE_BY_LANGUAGE[baseCode] ?? baseCode;
     
     let quality = 1.0;
     let hasExplicitQ = false;
