@@ -47,6 +47,10 @@ describe('Language Detector', () => {
       expect(detectPreferredLanguage('en;q=0.5,es;q=0.9')).toBe('es');
     });
 
+    it('maps the browser code for Estonian to the site locale', () => {
+      expect(detectPreferredLanguage('et-EE,et;q=0.9,en;q=0.8')).toBe('ee');
+    });
+
     it('handles region-specific codes', () => {
       expect(detectPreferredLanguage('es-ES,en-US;q=0.8')).toBe('es');
     });
