@@ -30,7 +30,7 @@ test.describe('Legal Pages - Privacy and Legal Notice', () => {
     // Verify company details are somewhere on page
     const text = await page.textContent('body');
     expect(text).toContain('fatilum OÜ');
-    expect(text).toContain('14249878');
+    expect(text).toContain('17287833');
     expect(text).toContain('EE102888722');
   });
 
@@ -77,7 +77,7 @@ test.describe('Legal Pages - Privacy and Legal Notice', () => {
     // Verify company details are somewhere on page
     const text = await page.textContent('body');
     expect(text).toContain('fatilum OÜ');
-    expect(text).toContain('14249878');
+    expect(text).toContain('17287833');
     expect(text).toContain('EE102888722');
     expect(text).toContain('Ahtri tn 12, 15551 Tallinn');
   });
