@@ -47,7 +47,7 @@ export default function PrivacyPolicy() {
             <h2 className="text-2xl font-semibold mb-4 text-white">{t('sections.contact.title')}</h2>
             <div className="text-gray-300 space-y-2">
               <p><span className="font-semibold text-white">fatilum OÜ</span></p>
-              <p>{t('sections.contact.registry')}: 14249878</p>
+              <p>{t('sections.contact.registry')}: 17287833</p>
               <p>{t('sections.contact.vat')}: EE102888722</p>
               <p>{t('sections.contact.address')}: Ahtri tn 12, 15551 Tallinn, Estonia</p>
             </div>

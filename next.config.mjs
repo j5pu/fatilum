@@ -14,6 +14,14 @@ const nextConfig = {
       ],
     };
   },
+  async redirects() {
+    // Listed in the sitemap until December 2026.
+    return ['privacy', 'legal'].map((page) => ({
+      source: `/${page}`,
+      destination: `/en/${page}`,
+      permanent: true,
+    }));
+  },
   async headers() {
     return [
       {
